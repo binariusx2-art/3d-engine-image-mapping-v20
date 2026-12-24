@@ -1,0 +1,22 @@
+{
+    "image1": {
+        "data": "hwQQABAAAACZmZmZmZmZmZmZmZmZmZmZmd3d3d3d3ZmZ3d3d3d3dmZnd3d3d3d2Zmd3d3d3d3ZmZ3d3d3d3dmZnd3d3d3d2Zmd3d3d3d3ZmZ3d3d3d3dmZnd3d3d3d2Zmd3d3d3d3ZmZ3d3d3d3dmZnd3d3d3d2ZmZmZmZmZmZmZmZmZmZmZmQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Test_Texture_2"
+    },
+    "image2": {
+        "data": "hwQQABAAAACZmZmZmZmZmbm7u7u7u7ububu7u7u7u5u5u7u7u7u7m7m7u7u7u7ububu7u7u7u5u5u7u7u7u7m7m7u7u7u7ububu7u7u7u5u5u7u7u7u7m7m7u7u7u7ububu7u7u7u5u5u7u7u7u7m7m7u7u7u7ububu7u7u7u5uZmZmZmZmZmQ==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Test_Texture_1"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAiIiIiIiIiIoLd3W3W3d0o0tjd1m3djS3SjW3d3dbYLdLd2N3djd0t0m2N3d3Y1i3S1t3Yjd1tLWLd3Y3Y3d0mYt3djdjd3SbS1t3Yjd1tLdJtjd3d2NYt0t3Y3d2N3S3SjW3d3dbYLdLY3dZt3Y0tgt3dbdbd3SgiIiIiIiIiIg==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Test_Texture_0"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
