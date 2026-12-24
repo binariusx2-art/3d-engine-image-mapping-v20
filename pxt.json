@@ -1,0 +1,25 @@
+{
+    "name": "3d-engine-image-mapping-v20",
+    "description": "Custom blocks for MakeCode arcade",
+    "version": "1.0.0",
+    "dependencies": {
+        "device": "*",
+        "Console Overlay": "github:meeeeeeeep1/Console-Overlay#v0.1.0",
+        "sprite-scaling": "*",
+        "line canvas extension": "github:bladebaillio/line-canvas-extension#f63bc737ecafd848357b226a0a8870ccee6d97db",
+        "animation": "*",
+        "image mapping": "github:bladebaillio/image-mapping#v0.0.1",
+        "browser-events": "*"
+    },
+    "files": [
+        "README.md",
+        "_3D.blocks",
+        "_3D.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "preferredEditor": "tsprj",
+    "supportedTargets": [
+        "arcade"
+    ]
+}
